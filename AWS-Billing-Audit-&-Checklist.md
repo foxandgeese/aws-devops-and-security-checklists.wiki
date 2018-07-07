@@ -1,15 +1,15 @@
-### Why use this checklist
+###### Why use this checklist
 
 - Early warning to unauthorized activity
 - Reduce costs
 
-### When to use this checklist
+###### When to use this checklist
 
 - On receipt of every monthly AWS invoice
 - In case of any billing alarm
 - In case of any security incident o aberrant billing activity
 
-### Checklist
+***
 
 - [ ] Do you use consolidated billing and have a dedicated AWS account solely for billing?
 - [ ] Have you enabled PDF invoices by email in [Preferences](https://console.aws.amazon.com/billing/home#/preferences)?
@@ -36,4 +36,4 @@ View a **daily** report for the past 60 days grouped by Service (uncheck "upfron
 - [ ] Is growth moderate?
 - [ ] Have you identified the service whose growth is the fastest, and contacted the appropriate staff to find ways to reduce?
 
-## Please explain any unchecked boxes
+#### Please explain any unchecked boxes
